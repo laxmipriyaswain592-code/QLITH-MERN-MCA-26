@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+/* h1{
+
+    border: 1px solid red;
+}
+
+#heading-id{
+
+    background-color: aqua;
+
+}
+.this-class-heading{
+
+    background-color: blue;
+
+}
+
+p, button, span, ul, li, #heading-id{
+    border: 5px solid yellow;
+} */
+.containter {
+  border-color: 1px solid red;
+}
+/* .containter p{
+background-color: aqua;
+}
+.containter >p{
+    border: 5px solid blue
+} */
+/* .containter > div >p{
+    background-color:brown;
+}
+  */
+.container > div > div p + button {
+  background-color: red;
+}
+#pseudo-container button:hover {
+  border: 1px solid red;
+  background-color: red;
+}
+/* #pseudo-container >p:hovor {
+  background-color: green;
+}
+#pseudo-container > a{
+  border:5px solid red;
+}
+#pseudo-container > a:active{
+  background-color: green;
+}
+#pseudo-containrt ul li:first-child{
+  background-color: aqua;
+}
+#pseudo-containrt ul li:last-child{
+  background-color: aqua;
+}
+#pseudo-containrt ul li:nth-child(4){
+  background-color: aqua;
+}
+
+  */
+ul li:nth-child(3) {
+   background-color: red;
+ 
+}
+ul li:nth-child(even){
+  background-color: blue;
+}
+ul list:nth-child(odd){
+  background-color: brown;
+}
+#pseudo-container p::first-child{
+  background-color: red;
+  font-size: larger;
+}
+#pseudo-else-container h1{
+  border: 1px solid red;
+}
+#pseudo-else-container h1::before{
+content:"This is from before";
+}
+#pseudo-else-container h1::after{
+  content: "This is from after";
+}
+#pseudo-else-container input{
+  border: 1px solid red;
+}
+#pseudo-else-container input::placeholder{
+  background-color: aqua;
+}
+
+
+
+
